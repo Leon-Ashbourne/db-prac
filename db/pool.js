@@ -6,7 +6,7 @@ dotenv.config();
 
 module.exports = new Pool({
     host: "localhost",
-    user: process.env.USERR,
+    user: process.env.USER,
     database: process.env.DATABASE_NAME,
     password: process.env.DATABASE_PASSWORD,
     port: 5423,
