@@ -1,0 +1,15 @@
+<html>
+    <body>
+        <h1>Users List: </h1>
+        <% if(users.length > 0) {%>
+            <ul>
+                <% users.forEach((user) => {%> 
+                    <li>
+                        ID: <%= user.id%>,  Name: <%= user.name %>
+                    </li>
+                <%})%>
+            </ul>
+        <%}%>
+        <a href="/new">create new user</a>
+    </body>
+</html>
